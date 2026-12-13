@@ -1,0 +1,125 @@
+{
+  "config": {
+    "method": "regex",
+    "data": "data/iocs.jsonl",
+    "n_docs": 37,
+    "timestamp": "2026-12-13T06:41:48+00:00",
+    "collapse_hosts": true,
+    "regex_backend": "fallback",
+    "ioc_finder_version": null
+  },
+  "stats": {},
+  "metrics": {
+    "n_docs": 37,
+    "collapse_hosts": true,
+    "micro": {
+      "precision": 0.642515923566879,
+      "recall": 0.6518578352180937,
+      "f1": 0.6471531676022454,
+      "tp": 807,
+      "fp": 449,
+      "fn": 431
+    },
+    "per_type": {
+      "ipv4": {
+        "precision": 0.8974358974358975,
+        "recall": 0.995260663507109,
+        "f1": 0.9438202247191011,
+        "tp": 210,
+        "fp": 24,
+        "fn": 1,
+        "n_pred": 240,
+        "hallucination_rate": 0.0
+      },
+      "domain": {
+        "precision": 0.6334164588528678,
+        "recall": 0.5215605749486653,
+        "f1": 0.572072072072072,
+        "tp": 254,
+        "fp": 147,
+        "fn": 233,
+        "n_pred": 445,
+        "hallucination_rate": 0.0
+      },
+      "url": {
+        "precision": 0.5416666666666666,
+        "recall": 0.2139917695473251,
+        "f1": 0.30678466076696165,
+        "tp": 52,
+        "fp": 44,
+        "fn": 191,
+        "n_pred": 96,
+        "hallucination_rate": 0.0
+      },
+      "email": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 14,
+        "fn": 0,
+        "n_pred": 14,
+        "hallucination_rate": 0.0
+      },
+      "md5": {
+        "precision": 0.8783783783783784,
+        "recall": 1.0,
+        "f1": 0.935251798561151,
+        "tp": 65,
+        "fp": 9,
+        "fn": 0,
+        "n_pred": 74,
+        "hallucination_rate": 0.0
+      },
+      "sha1": {
+        "precision": 0.9180327868852459,
+        "recall": 0.9032258064516129,
+        "f1": 0.9105691056910569,
+        "tp": 56,
+        "fp": 5,
+        "fn": 6,
+        "n_pred": 61,
+        "hallucination_rate": 0.03278688524590164
+      },
+      "sha256": {
+        "precision": 0.9770114942528736,
+        "recall": 1.0,
+        "f1": 0.9883720930232558,
+        "tp": 170,
+        "fp": 4,
+        "fn": 0,
+        "n_pred": 174,
+        "hallucination_rate": 0.005747126436781609
+      },
+      "cve": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 44,
+        "fn": 0,
+        "n_pred": 44,
+        "hallucination_rate": 0.0
+      },
+      "attack_technique": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 158,
+        "fn": 0,
+        "n_pred": 158,
+        "hallucination_rate": 0.0
+      }
+    },
+    "hallucination": {
+      "n_pred": 1306,
+      "n_ungrounded": 3,
+      "rate": 0.002297090352220521,
+      "n_ungrounded_strict": 617,
+      "rate_strict": 0.4724349157733537,
+      "quotes_checked": 0,
+      "quote_ungrounded_rate": null
+    }
+  }
+}

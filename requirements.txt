@@ -1,6 +1,8 @@
 ioc-finder
 pydantic>=2
 pytest
-# LLM baseline backends (install the one you use)
+# LLM backends (install the one you use; Ollama/vLLM also work via stdlib HTTP fallback)
 anthropic
 openai
+# Interactive analyst review UI
+streamlit

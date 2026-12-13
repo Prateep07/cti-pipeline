@@ -1,15 +1,21 @@
-"""Refanging, canonical value normalisation and grounding checks.
+"""Refanging, canonical value normalisation, pinned ATT&CK validation, and grounding checks.
 
-Grounding answers: "does this extracted value actually appear in the report?"
-Two levels are reported everywhere:
-  strict  - the value appears character-for-character in the raw text
-  relaxed - the value appears after refanging (hxxp -> http, [.] -> .) and lower-casing
-Defanged IOCs are normal in CTI, so `relaxed` is the primary hallucination criterion and
-`strict` is reported alongside it.
+Grounding answers: "does this extracted item actually appear in / stem from the report?"
+- Lexical IOC types (ipv4, ipv6, domain, url, email, md5, sha1, sha256, cve):
+    strict  - boundary-aware match of raw value in raw text
+    relaxed - boundary-aware match after refanging (hxxp -> http, [.] -> .) and lower-casing
+- Semantic type (attack_technique):
+    accepts either an explicit ATT&CK ID in the text OR a valid pinned ATT&CK ID supported
+    by a grounded verbatim quote from the report.
 """
 from __future__ import annotations
 
+import functools
+import json
 import re
+from pathlib import Path
+
+from .schema import SEMANTIC_IOC_TYPES
 
 _REFANG_RULES = [
     (re.compile(r"hxxp", re.I), "http"),
@@ -24,6 +30,26 @@ _TRAILING_PUNCT = ".,;:)]}'\""
 # so 1.2.3.4 is NOT found inside 11.2.3.45 or 1.2.3.4.5.
 _LEFT = r"(?<![A-Za-z0-9._-])"
 _RIGHT = r"(?![A-Za-z0-9_-]|\.[A-Za-z0-9])"
+
+DEFAULT_ATTACK_CATALOG = Path(__file__).resolve().parents[1] / "data" / "reference" / "attack_techniques.json"
+
+
+@functools.lru_cache(maxsize=8)
+def load_attack_catalog(path: str | Path | None = None) -> tuple[str, dict[str, str]]:
+    """Load the pinned MITRE ATT&CK technique catalog -> (version, {id: title})."""
+    p = Path(path) if path else DEFAULT_ATTACK_CATALOG
+    if not p.exists():
+        return ("unpinned", {})
+    data = json.loads(p.read_text(encoding="utf-8"))
+    return data.get("version", "unknown"), {k.upper(): v for k, v in data.get("techniques", {}).items()}
+
+
+def is_valid_attack_id(tid: str, catalog_path: str | Path | None = None) -> bool:
+    """Return True if `tid` exists in the pinned MITRE ATT&CK catalog."""
+    _, techs = load_attack_catalog(str(catalog_path) if catalog_path else None)
+    if not techs:
+        return re.fullmatch(r"T\d{4}(?:\.\d{3})?", tid.strip().upper()) is not None
+    return tid.strip().upper() in techs
 
 
 def refang(s: str) -> str:
@@ -50,9 +76,24 @@ def _find(needle: str, haystack: str) -> bool:
     return re.search(_LEFT + re.escape(needle) + _RIGHT, haystack) is not None
 
 
-def grounded(type_: str, value: str, text: str) -> tuple[bool, bool]:
-    """Return (strict, relaxed) grounding of `value` in `text`."""
+def grounded(
+    type_: str,
+    value: str,
+    text: str,
+    quote: str = "",
+    catalog_path: str | Path | None = None,
+) -> tuple[bool, bool]:
+    """Return (strict, relaxed) grounding of `value` in `text`.
+
+    For `attack_technique`, relaxed grounding succeeds when either the ID literally
+    appears in `text` OR `quote` is grounded in `text` and `value` is a valid ID
+    in the pinned ATT&CK catalog.
+    """
     strict = _find(value.strip(), text)
+    if type_ in SEMANTIC_IOC_TYPES:
+        id_in_text = _find(normalize_value(type_, value).lower(), refang(text).lower())
+        quote_ok = bool(quote.strip()) and quote_grounded(quote, text) and is_valid_attack_id(value, catalog_path)
+        return strict, (id_in_text or quote_ok)
     relaxed = _find(normalize_value(type_, value).lower(), refang(text).lower())
     return strict, relaxed
 

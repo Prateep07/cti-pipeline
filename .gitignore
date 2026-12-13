@@ -17,6 +17,7 @@ htmlcov/
 
 # Local LLM response cache & sensitive keys
 results/cache/
+data/raw/
 .env
 .env.*
 *.log

@@ -25,6 +25,69 @@ _IOC_FINDER_KEYS = {
     "cves": "cve",
 }
 
+# Explicit private / local / non-routable networks (deliberately excludes RFC 5737 / RFC 3849
+# documentation ranges such as 192.0.2.0/24, 198.51.100.0/24, 203.0.113.0/24, 2001:db8::/32
+# so synthetic smoke tests remain testable).
+_PRIVATE_V4_NETS = (
+    ipaddress.IPv4Network("0.0.0.0/8"),
+    ipaddress.IPv4Network("10.0.0.0/8"),
+    ipaddress.IPv4Network("100.64.0.0/10"),
+    ipaddress.IPv4Network("127.0.0.0/8"),
+    ipaddress.IPv4Network("169.254.0.0/16"),
+    ipaddress.IPv4Network("172.16.0.0/12"),
+    ipaddress.IPv4Network("192.168.0.0/16"),
+    ipaddress.IPv4Network("224.0.0.0/4"),
+    ipaddress.IPv4Network("240.0.0.0/4"),
+)
+_PRIVATE_V6_NETS = (
+    ipaddress.IPv6Network("::/128"),
+    ipaddress.IPv6Network("::1/128"),
+    ipaddress.IPv6Network("fc00::/7"),
+    ipaddress.IPv6Network("fe80::/10"),
+    ipaddress.IPv6Network("ff00::/8"),
+)
+
+_VERSION_PREFIX = re.compile(
+    r"(?:\b(?:version|ver|release|rel|build|sdk|firmware|kernel|driver|os|app)\.?\s*|\bv\.?\s*)$",
+    re.I,
+)
+_VERSION_SUFFIX = re.compile(r"^(?:[-_.]?(?:alpha|beta|rc\d*|sp\d+)|\.\d+)", re.I)
+
+
+def is_private_or_local_ip(value: str) -> bool:
+    """Return True for RFC 1918, loopback, link-local, CGNAT, or multicast IPs."""
+    try:
+        ip = ipaddress.ip_address(value.strip())
+    except ValueError:
+        return False
+    nets = _PRIVATE_V4_NETS if ip.version == 4 else _PRIVATE_V6_NETS
+    return any(ip in net for net in nets)
+
+
+def is_version_number_in_text(ip_str: str, text: str) -> bool:
+    """Return True if every occurrence of `ip_str` in `text` is formatted as a version number."""
+    matches = list(re.finditer(rf"(?<![\w.]){re.escape(ip_str)}(?![\w])", text))
+    if not matches:
+        return False
+    for m in matches:
+        prefix = text[max(0, m.start() - 24) : m.start()]
+        suffix = text[m.end() : m.end() + 16]
+        if not (_VERSION_PREFIX.search(prefix) or _VERSION_SUFFIX.match(suffix)):
+            return False
+    return True
+
+
+def _filter_items(items: list[dict], refanged_text: str) -> list[dict]:
+    kept: list[dict] = []
+    for it in items:
+        t, v = it["type"], it["value"]
+        if t in ("ipv4", "ipv6") and is_private_or_local_ip(v):
+            continue
+        if t == "ipv4" and is_version_number_in_text(v, refanged_text):
+            continue
+        kept.append(it)
+    return _dedupe(kept)
+
 
 def ioc_finder_available() -> bool:
     try:
@@ -63,25 +126,25 @@ def _flatten(x) -> list[str]:
 
 
 def _extract_ioc_finder(text: str) -> list[dict]:
-    # NOTE: written against ioc-finder's documented result keys; not exercised in the sandbox
-    # where this was authored (no PyPI access). Run tests/test_regex.py after installing it.
     from ioc_finder import find_iocs
 
-    res = find_iocs(text)
+    included = [*_IOC_FINDER_KEYS.keys(), "attack_techniques"]
+    res = find_iocs(text, included_ioc_types=included)
     items = []
     for key, type_ in _IOC_FINDER_KEYS.items():
         for v in _flatten(res.get(key, [])):
-            items.append({"type": type_, "value": v, "quote": ""})
+            items.append({"type": type_, "value": v, "quote": "", "role": "unknown", "confidence": 1.0})
     for v in _flatten(res.get("attack_techniques", [])):
-        items.append({"type": "attack_technique", "value": v, "quote": ""})
-    return _dedupe(items)
+        items.append({"type": "attack_technique", "value": v, "quote": "", "role": "unknown", "confidence": 1.0})
+    return _filter_items(items, refang(text))
 
 
 # ---------------------------------------------------------------- built-in fallback
 _TLDS = {
     "com", "net", "org", "io", "info", "biz", "co", "ru", "cn", "de", "uk", "us", "xyz", "top",
     "site", "online", "club", "cc", "tk", "ml", "ga", "cf", "gq", "in", "fr", "nl", "br", "jp",
-    "kr", "eu", "me", "tv", "su", "ir", "ua",
+    "kr", "eu", "me", "tv", "su", "ir", "ua", "cfd", "icu", "homes", "blog", "shop", "live",
+    "store", "press", "bond", "digital", "pro", "exposed", "asia", "supply", "today", "tech",
 }
 _RE_URL = re.compile(r"\b(?:https?|ftp)://[^\s<>\"')\]]+", re.I)
 _RE_EMAIL = re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b")
@@ -104,7 +167,7 @@ def _extract_fallback(text: str) -> list[dict]:
     items: list[dict] = []
 
     def add(type_: str, value: str) -> None:
-        items.append({"type": type_, "value": value, "quote": ""})
+        items.append({"type": type_, "value": value, "quote": "", "role": "unknown", "confidence": 1.0})
 
     for m in _RE_URL.finditer(t):
         add("url", m.group(0).rstrip(".,;:"))
@@ -132,7 +195,7 @@ def _extract_fallback(text: str) -> list[dict]:
         add("cve", m.group(0))
     for m in _RE_TECH.finditer(t):
         add("attack_technique", m.group(0))
-    return _dedupe(items)
+    return _filter_items(items, t)
 
 
 def extract(text: str, backend: str = "auto") -> tuple[list[dict], str]:

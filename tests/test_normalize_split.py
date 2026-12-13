@@ -1,7 +1,15 @@
 from pathlib import Path
 
-from cti.data import group_of, group_split, load_jsonl, near_duplicates
-from cti.normalize import grounded, normalize_value, quote_grounded, refang
+from cti.data import (
+    dataset_stats,
+    gold_in_text_filter,
+    group_of,
+    group_split,
+    load_jsonl,
+    near_duplicates,
+    validate_attack_ids,
+)
+from cti.normalize import grounded, is_valid_attack_id, normalize_value, quote_grounded, refang
 
 SAMPLE = Path(__file__).parents[1] / "data" / "sample" / "sample_reports.jsonl"
 
@@ -33,6 +41,26 @@ def test_grounding_respects_boundaries():
     assert grounded("attack_technique", "T1059", "used T1059.001 here") == (False, False)
 
 
+def test_semantic_attack_technique_grounding_and_pinned_catalog():
+    assert is_valid_attack_id("T1059.001")
+    assert not is_valid_attack_id("T9999.999")
+    # Prose mention with grounded quote and valid pinned ID succeeds under relaxed grounding
+    strict, relaxed = grounded(
+        "attack_technique",
+        "T1059.001",
+        "The attacker executed an encoded PowerShell script.",
+        quote="executed an encoded PowerShell script",
+    )
+    assert (strict, relaxed) == (False, True)
+    # Bogus ID even with grounded quote is rejected
+    assert grounded(
+        "attack_technique",
+        "T9999",
+        "The attacker executed an encoded PowerShell script.",
+        quote="executed an encoded PowerShell script",
+    ) == (False, False)
+
+
 def test_quote_grounded():
     text = "The loader contacts the C2 server\nat 203.0.113.45 over HTTPS."
     assert quote_grounded("C2 server at 203.0.113.45", text)
@@ -58,3 +86,28 @@ def test_near_duplicates_detected():
     c = [{"id": "c", "text": "completely different words about ransomware and phishing infrastructure here"}]
     assert near_duplicates(a, b)[0][:2] == ("a", "b")
     assert near_duplicates(a, c) == []
+
+
+def test_gold_in_text_filter_and_stats_and_attack_validation():
+    recs = [
+        {
+            "id": "d1",
+            "source": "v1",
+            "campaign": "c1",
+            "text": "C2 at 203.0.113.45 and PowerShell.",
+            "gold": [
+                {"type": "ipv4", "value": "203.0.113.45"},
+                {"type": "ipv4", "value": "198.51.100.99"},  # not in text
+                {"type": "attack_technique", "value": "T1059.001"},
+                {"type": "attack_technique", "value": "T9999"},
+            ],
+        }
+    ]
+    filtered, fstats = gold_in_text_filter(recs, filter_attack=True)
+    assert fstats["dropped_ungrounded"] == 1
+    assert fstats["dropped_invalid_attack"] == 1
+    assert len(filtered[0]["gold"]) == 2
+    st = dataset_stats(filtered)
+    assert st["n_docs"] == 1 and st["total_gold"] == 2
+    av = validate_attack_ids(recs)
+    assert av["valid"] == 1 and av["invalid_count"] == 1

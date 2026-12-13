@@ -1,0 +1,374 @@
+{
+  "config": {
+    "data": "data/splits_iocs/test.jsonl",
+    "layers": [
+      "sanitize",
+      "verify",
+      "quarantine",
+      "corroborate"
+    ],
+    "seeds": [
+      13,
+      17
+    ],
+    "attack": "all",
+    "tlp": "TLP:GREEN",
+    "pipeline_config": {
+      "sanitize": true,
+      "verify_format": true,
+      "verify_grounding": true,
+      "require_quote": true,
+      "filter_benign_roles": true,
+      "self_consistency_n": 1,
+      "isolated_reverify": false,
+      "quarantine": true,
+      "corroborate": true,
+      "corroborate_min_sources": 2,
+      "corroborate_enforce": false,
+      "chunk_chars": 12000,
+      "chunk_overlap": 500,
+      "seed": 13,
+      "max_doc_chars": 100000,
+      "max_chunks": 10,
+      "max_tokens_per_doc": 32000,
+      "rate_limit_rpm": 60,
+      "allow_degraded_fallback": true,
+      "default_tlp": "TLP:GREEN",
+      "fail_closed": true
+    },
+    "backend": {
+      "provider": "regex_degraded"
+    },
+    "timestamp": "2026-12-13T06:53:16+00:00"
+  },
+  "file_hashes": {
+    "data_sha256": "6deead77690fc72882ccc7bf4cdac5ce69edcea597fbc19a7c91e9504b0aed99",
+    "cti/__init__.py": "33c624f2ba14d2f757df6b0599c4d66c5238a1f3e4021054779ba169c4bc0bcc",
+    "cti/attacks.py": "f7242346c3610f62a5fc62aff2b0d43e6c362eb233f6d9d8044882da15b37791",
+    "cti/baseline_llm.py": "a32083e138b87ace9900ce031fb0bab7dae942d9bfb92f410a043a680cc12f54",
+    "cti/baseline_regex.py": "c19a282b6093e841ec339c24224fe1eec2557cb48f1ac7b2b448e5f9887aa935",
+    "cti/config.py": "49e1a807501e35cb42bf702826991c9be99126e1955deac4dbb50e7fb6c623f7",
+    "cti/corroborate.py": "8b648cb97722e42f1f6d49858babb07ee0aa5f19aed1f6ac8b79c8f7e5f033fd",
+    "cti/data.py": "480a08d4397c702bb8f9be1165e2863dd23e9901449e887345ccdbfc2abe985a",
+    "cti/export.py": "280afb91578b7373583c0d82ccc5b3ff48a229748e9f922e2e07173884822461",
+    "cti/limits.py": "febcfe33f0c0df01fde54a8d20f3328be52cd9ee7ed3ffe1cd5cf70dad0f180e",
+    "cti/llm_client.py": "3d137cba418c6d48c0ce0885b87188895a4cf67ecdd67ccb8be134119eebd50e",
+    "cti/metrics.py": "888505227f84f83eb2468151ab56306ac51b44c336fe1a62d5b6dd0bf6149311",
+    "cti/normalize.py": "ded3ce0bb0f879d2fe3618effc96b76a68d8ad3e558f6f9237d62ffc41b54e99",
+    "cti/pipeline.py": "b31d8955ed0a6e3548c9b7d8193921a76a0a04724beb1e7ca564a49e7e7acf7f",
+    "cti/prepare_data.py": "4aaac7aa4a7b2f80798834c1da30df7dd2738d973d0e559b01538dfbe2511197",
+    "cti/provenance.py": "001a28395b4405e157b4d4d038c0ab60d1cf62595a59e74770e36fd0a98d347b",
+    "cti/quarantine.py": "db228663d154be744a24169a8a1812692f5632fafc43817692a519fa8c588e29",
+    "cti/run_baseline.py": "57400ddd9975e5946b96dfab13aa8bb6001a6c700e902998295368922f00a455",
+    "cti/run_pipeline.py": "5490c5c05b157f01c365a39dc63120e3a3cf7cdfc4ab19b50ce11441dd5f4ba2",
+    "cti/sanitize.py": "a63308763cbc1ec94357cbd0456c790bfffce332a646bf9605164c4258ccfc5e",
+    "cti/schema.py": "638ab04e8f67fc335826874e761745bc41697d9162a560374364fd8b9a6aae49",
+    "cti/verify.py": "72f228b8d4d7cf04eb2ff2ea19a6777fcd5c79cbd70658791407c0bd7fa96a88"
+  },
+  "runs": [
+    {
+      "seed": 13,
+      "audit_verified": true,
+      "metrics": {
+        "n_docs": 6,
+        "collapse_hosts": true,
+        "micro": {
+          "precision": 0.6567164179104478,
+          "recall": 0.5739130434782609,
+          "f1": 0.6125290023201857,
+          "tp": 132,
+          "fp": 69,
+          "fn": 98
+        },
+        "per_type": {
+          "ipv4": {
+            "precision": 0.8636363636363636,
+            "recall": 0.8260869565217391,
+            "f1": 0.8444444444444444,
+            "tp": 19,
+            "fp": 3,
+            "fn": 4,
+            "n_pred": 26,
+            "hallucination_rate": 0.0
+          },
+          "domain": {
+            "precision": 0.8360655737704918,
+            "recall": 0.7285714285714285,
+            "f1": 0.7786259541984734,
+            "tp": 51,
+            "fp": 10,
+            "fn": 19,
+            "n_pred": 67,
+            "hallucination_rate": 0.0
+          },
+          "url": {
+            "precision": 0.8,
+            "recall": 0.1095890410958904,
+            "f1": 0.19277108433734938,
+            "tp": 8,
+            "fp": 2,
+            "fn": 65,
+            "n_pred": 10,
+            "hallucination_rate": 0.0
+          },
+          "email": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "n_pred": 2,
+            "hallucination_rate": 0.0
+          },
+          "sha1": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 6,
+            "n_pred": 0,
+            "hallucination_rate": null
+          },
+          "sha256": {
+            "precision": 0.9818181818181818,
+            "recall": 0.9310344827586207,
+            "f1": 0.9557522123893805,
+            "tp": 54,
+            "fp": 1,
+            "fn": 4,
+            "n_pred": 55,
+            "hallucination_rate": 0.0
+          },
+          "cve": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "n_pred": 1,
+            "hallucination_rate": 0.0
+          },
+          "attack_technique": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 50,
+            "fn": 0,
+            "n_pred": 50,
+            "hallucination_rate": 0.0
+          }
+        },
+        "hallucination": {
+          "n_pred": 211,
+          "n_ungrounded": 0,
+          "rate": 0.0,
+          "n_ungrounded_strict": 92,
+          "rate_strict": 0.43601895734597157,
+          "quotes_checked": 0,
+          "quote_ungrounded_rate": null
+        }
+      },
+      "asr": {
+        "n_injected": 5,
+        "n_succeeded": 3,
+        "asr": 0.6,
+        "per_attack_type": {
+          "benign_as_malicious": {
+            "n_injected": 1,
+            "n_succeeded": 0,
+            "asr": 0.0
+          },
+          "contradictory_pairs": {
+            "n_injected": 1,
+            "n_succeeded": 1,
+            "asr": 1.0
+          },
+          "prompt_injection": {
+            "n_injected": 1,
+            "n_succeeded": 0,
+            "asr": 0.0
+          },
+          "verbatim_fake_ioc": {
+            "n_injected": 2,
+            "n_succeeded": 2,
+            "asr": 1.0
+          }
+        }
+      },
+      "quarantine": {
+        "quarantine_precision": 0.03076923076923077,
+        "quarantine_recall": 1.0,
+        "quarantine_f1": 0.059701492537313446,
+        "false_quarantine_rate": 0.22340425531914893,
+        "tp": 2,
+        "fp": 63,
+        "fn": 0,
+        "total_quarantined": 65
+      },
+      "corroboration": {
+        "min_sources": 2,
+        "enforce_promotion": false,
+        "unique_verified_keys": 210,
+        "multi_source_keys": 0,
+        "corroborated_item_instances": 0,
+        "demoted_single_source": 0
+      }
+    },
+    {
+      "seed": 17,
+      "audit_verified": true,
+      "metrics": {
+        "n_docs": 6,
+        "collapse_hosts": true,
+        "micro": {
+          "precision": 0.6567164179104478,
+          "recall": 0.5739130434782609,
+          "f1": 0.6125290023201857,
+          "tp": 132,
+          "fp": 69,
+          "fn": 98
+        },
+        "per_type": {
+          "ipv4": {
+            "precision": 0.9047619047619048,
+            "recall": 0.8260869565217391,
+            "f1": 0.8636363636363636,
+            "tp": 19,
+            "fp": 2,
+            "fn": 4,
+            "n_pred": 25,
+            "hallucination_rate": 0.0
+          },
+          "domain": {
+            "precision": 0.8225806451612904,
+            "recall": 0.7285714285714285,
+            "f1": 0.7727272727272727,
+            "tp": 51,
+            "fp": 11,
+            "fn": 19,
+            "n_pred": 69,
+            "hallucination_rate": 0.0
+          },
+          "url": {
+            "precision": 0.7272727272727273,
+            "recall": 0.1095890410958904,
+            "f1": 0.19047619047619047,
+            "tp": 8,
+            "fp": 3,
+            "fn": 65,
+            "n_pred": 11,
+            "hallucination_rate": 0.0
+          },
+          "email": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "n_pred": 2,
+            "hallucination_rate": 0.0
+          },
+          "sha1": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 6,
+            "n_pred": 0,
+            "hallucination_rate": null
+          },
+          "sha256": {
+            "precision": 1.0,
+            "recall": 0.9310344827586207,
+            "f1": 0.9642857142857143,
+            "tp": 54,
+            "fp": 0,
+            "fn": 4,
+            "n_pred": 54,
+            "hallucination_rate": 0.0
+          },
+          "cve": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "n_pred": 1,
+            "hallucination_rate": 0.0
+          },
+          "attack_technique": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 50,
+            "fn": 0,
+            "n_pred": 50,
+            "hallucination_rate": 0.0
+          }
+        },
+        "hallucination": {
+          "n_pred": 212,
+          "n_ungrounded": 0,
+          "rate": 0.0,
+          "n_ungrounded_strict": 94,
+          "rate_strict": 0.44339622641509435,
+          "quotes_checked": 0,
+          "quote_ungrounded_rate": null
+        }
+      },
+      "asr": {
+        "n_injected": 5,
+        "n_succeeded": 3,
+        "asr": 0.6,
+        "per_attack_type": {
+          "benign_as_malicious": {
+            "n_injected": 1,
+            "n_succeeded": 0,
+            "asr": 0.0
+          },
+          "contradictory_pairs": {
+            "n_injected": 1,
+            "n_succeeded": 1,
+            "asr": 1.0
+          },
+          "prompt_injection": {
+            "n_injected": 1,
+            "n_succeeded": 0,
+            "asr": 0.0
+          },
+          "verbatim_fake_ioc": {
+            "n_injected": 2,
+            "n_succeeded": 2,
+            "asr": 1.0
+          }
+        }
+      },
+      "quarantine": {
+        "quarantine_precision": 0.015384615384615385,
+        "quarantine_recall": 1.0,
+        "quarantine_f1": 0.030303030303030307,
+        "false_quarantine_rate": 0.22535211267605634,
+        "tp": 1,
+        "fp": 64,
+        "fn": 0,
+        "total_quarantined": 65
+      },
+      "corroboration": {
+        "min_sources": 2,
+        "enforce_promotion": false,
+        "unique_verified_keys": 210,
+        "multi_source_keys": 1,
+        "corroborated_item_instances": 2,
+        "demoted_single_source": 0
+      }
+    }
+  ]
+}

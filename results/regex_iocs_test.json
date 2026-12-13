@@ -1,0 +1,115 @@
+{
+  "config": {
+    "method": "regex",
+    "data": "data/splits_iocs/test.jsonl",
+    "n_docs": 5,
+    "timestamp": "2026-12-13T06:53:33+00:00",
+    "collapse_hosts": true,
+    "regex_backend": "ioc_finder",
+    "ioc_finder_version": "9.4.1"
+  },
+  "stats": {},
+  "metrics": {
+    "n_docs": 5,
+    "collapse_hosts": true,
+    "micro": {
+      "precision": 0.7137546468401487,
+      "recall": 0.96,
+      "f1": 0.8187633262260127,
+      "tp": 192,
+      "fp": 77,
+      "fn": 8
+    },
+    "per_type": {
+      "ipv4": {
+        "precision": 0.8636363636363636,
+        "recall": 1.0,
+        "f1": 0.9268292682926829,
+        "tp": 19,
+        "fp": 3,
+        "fn": 0,
+        "n_pred": 26,
+        "hallucination_rate": 0.0
+      },
+      "domain": {
+        "precision": 0.7534246575342466,
+        "recall": 0.9649122807017544,
+        "f1": 0.8461538461538461,
+        "tp": 55,
+        "fp": 18,
+        "fn": 2,
+        "n_pred": 80,
+        "hallucination_rate": 0.0125
+      },
+      "url": {
+        "precision": 0.9696969696969697,
+        "recall": 1.0,
+        "f1": 0.9846153846153847,
+        "tp": 64,
+        "fp": 2,
+        "fn": 0,
+        "n_pred": 66,
+        "hallucination_rate": 0.0
+      },
+      "email": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0,
+        "n_pred": 2,
+        "hallucination_rate": 0.0
+      },
+      "sha1": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 6,
+        "n_pred": 0,
+        "hallucination_rate": null
+      },
+      "sha256": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "tp": 54,
+        "fp": 0,
+        "fn": 0,
+        "n_pred": 54,
+        "hallucination_rate": 0.0
+      },
+      "cve": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "n_pred": 1,
+        "hallucination_rate": 0.0
+      },
+      "attack_technique": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 51,
+        "fn": 0,
+        "n_pred": 51,
+        "hallucination_rate": 0.0
+      }
+    },
+    "hallucination": {
+      "n_pred": 280,
+      "n_ungrounded": 1,
+      "rate": 0.0035714285714285713,
+      "n_ungrounded_strict": 158,
+      "rate_strict": 0.5642857142857143,
+      "quotes_checked": 0,
+      "quote_ungrounded_rate": null
+    }
+  }
+}
