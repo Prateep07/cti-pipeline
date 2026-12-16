@@ -90,3 +90,9 @@ iana.org
 icann.org
 w3.org
 ietf.org
+malwarebytes.com
+intezer.com
+eset.com
+114dns.com
+duba.net
+360.cn

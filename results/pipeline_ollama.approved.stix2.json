@@ -1,0 +1,3152 @@
+{
+  "type": "bundle",
+  "id": "bundle--cd3e29d4-c8b2-5264-9adf-ef22e242890c",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f3df9022-4c89-5e07-921f-3bf7d21d826d",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: malwarebytes.com",
+      "pattern": "[domain-name:value = 'malwarebytes.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--45fcbd57-8851-5c2e-970b-abeb2ea0545d",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: ads-goo.click",
+      "pattern": "[domain-name:value = 'ads-goo.click']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6edfd065-4363-5aaf-bd2e-9c0ca67dbb0d",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: ads-overview.com",
+      "pattern": "[domain-name:value = 'ads-overview.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--933feb4b-1377-5586-9be4-cf9588dff3c3",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: account-costumers.site",
+      "pattern": "[domain-name:value = 'account-costumers.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1dac0c2f-f6d7-56aa-8523-82e811caf279",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: account-worda-ads.benephica.com",
+      "pattern": "[domain-name:value = 'account-worda-ads.benephica.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3d7f7916-b34c-5635-83d3-9574f6e3aadb",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: account-worda-ads.cacaobliss.pt",
+      "pattern": "[domain-name:value = 'account-worda-ads.cacaobliss.pt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a81ace08-7722-5142-a030-90f00acfe636",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: account.universitas-studio.es",
+      "pattern": "[domain-name:value = 'account.universitas-studio.es']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8419a978-eb22-527b-9fa9-c9361a502848",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: accounts-ads.site",
+      "pattern": "[domain-name:value = 'accounts-ads.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--037465a4-eb88-5540-89c7-06e9ce56813c",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: accounts.google.lt1l.com",
+      "pattern": "[domain-name:value = 'accounts.google.lt1l.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7b8cf90-47d3-56b6-8292-6f64670dda52",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: accounts.goosggles.com",
+      "pattern": "[domain-name:value = 'accounts.goosggles.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a5da07ec-f8de-5b3d-92e1-67f368be8320",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: accounts.lichseagame.com",
+      "pattern": "[domain-name:value = 'accounts.lichseagame.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cfee228c-d10a-5ded-a0b8-b602a7b772a5",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: accousnt-ads.tmcampos.pt",
+      "pattern": "[domain-name:value = 'accousnt-ads.tmcampos.pt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f515395d-9d77-5ccb-bb47-3257d59b62ab",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: accousnt.benephica.pt",
+      "pattern": "[domain-name:value = 'accousnt.benephica.pt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9bbf153d-85d6-5577-b9e7-920254027006",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: accousnt.hyluxcase.me",
+      "pattern": "[domain-name:value = 'accousnt.hyluxcase.me']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--698e907b-f995-5a2e-a873-bdbff9b69868",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: accousnt.whenin.pt",
+      "pattern": "[domain-name:value = 'accousnt.whenin.pt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--dbdd4b62-5143-59b5-944f-b0bb11c23a77",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: ads-goog.link",
+      "pattern": "[domain-name:value = 'ads-goog.link']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77a76f53-8b1b-5239-b6be-b560a42fdf70",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: ads-google.io-es.com",
+      "pattern": "[domain-name:value = 'ads-google.io-es.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7336b013-f7f3-59e2-bda3-47b412f714eb",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: ads1.google.lt1l.com",
+      "pattern": "[domain-name:value = 'ads1.google.lt1l.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2632722b-bbb5-5754-88dc-81e1e730bd65",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: ads1.google.veef8f.com",
+      "pattern": "[domain-name:value = 'ads1.google.veef8f.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00bc40d8-6cd3-5914-8a4c-1c4e0d27bb29",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: adsettings.site",
+      "pattern": "[domain-name:value = 'adsettings.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b84e0a75-341a-5a4e-8f36-ce40eae15b3e",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: adsg00gle-v3.vercel.app",
+      "pattern": "[domain-name:value = 'adsg00gle-v3.vercel.app']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a1c5984a-9e8d-5b70-8a95-650fde83b9d3",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: adsgsetups.shop",
+      "pattern": "[domain-name:value = 'adsgsetups.shop']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4c009786-6f55-5c8f-8e0f-d797f4ac40a8",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: advertsing-acess.site",
+      "pattern": "[domain-name:value = 'advertsing-acess.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38fdce90-5eaa-5c68-894b-646f4068ed60",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: advertsing-v3.site",
+      "pattern": "[domain-name:value = 'advertsing-v3.site']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--761261a4-7e57-52fb-a972-c6ad5f06c57a",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: as.vn-login.shop",
+      "pattern": "[domain-name:value = 'as.vn-login.shop']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4871d6cc-b2bc-58d8-a9d6-235ab64473f8",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: benephica.pt",
+      "pattern": "[domain-name:value = 'benephica.pt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9e45b354-38c4-5962-ad9f-a731bb0af674",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: cacaobliss.pt",
+      "pattern": "[domain-name:value = 'cacaobliss.pt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7712c58a-bc05-5273-9533-af6b37dca979",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: colegiopergaminho.pt",
+      "pattern": "[domain-name:value = 'colegiopergaminho.pt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0882d11d-e1be-58f5-a49a-2224040795b0",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: docs-pr.top",
+      "pattern": "[domain-name:value = 'docs-pr.top']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--86a088ff-172f-5172-9ca4-54bd0fec9a82",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: tmcampos.pt",
+      "pattern": "[domain-name:value = 'tmcampos.pt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c6846fbc-e39b-585e-8e27-9ba3e1960e2f",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: vietnamworks.vn-login.shop",
+      "pattern": "[domain-name:value = 'vietnamworks.vn-login.shop']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_033"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--28b8ecd3-a20d-58d4-b658-ad8babfedb85",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 114.114.114.114",
+      "pattern": "[ipv4-addr:value = '114.114.114.114']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41c5032e-b452-5032-b172-e522a4bd53ea",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 223.5.5.5",
+      "pattern": "[ipv4-addr:value = '223.5.5.5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e3b5437b-1caa-52d9-8342-f37c5465be5a",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 202.189.8.72",
+      "pattern": "[ipv4-addr:value = '202.189.8.72']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d7c6946-6df4-5bd4-aed0-d4f623f9c014",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 47.96.17.237",
+      "pattern": "[ipv4-addr:value = '47.96.17.237']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5264d608-ba33-5dda-9b3e-7761ae27420b",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 202.105.1.187",
+      "pattern": "[ipv4-addr:value = '202.105.1.187']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a6af8ac2-0ec1-5f13-95c4-94c4c556118e",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 47.74.159.166",
+      "pattern": "[ipv4-addr:value = '47.74.159.166']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b1f78c65-7c50-5ad3-9da9-20be7a4fae37",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 8.130.87.195",
+      "pattern": "[ipv4-addr:value = '8.130.87.195']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--babb61b5-0527-5781-ae53-cacf23329eb6",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 47.108.162.218",
+      "pattern": "[ipv4-addr:value = '47.108.162.218']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b5b13f9c-7899-5d4c-8441-0dcbacf146e5",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 47.113.200.18",
+      "pattern": "[ipv4-addr:value = '47.113.200.18']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d4d4cdc-22c9-5190-8033-630fc3e5153a",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 47.104.138.190",
+      "pattern": "[ipv4-addr:value = '47.104.138.190']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d30a649-4b72-5190-87d2-116c561c8d24",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 120.24.193.58",
+      "pattern": "[ipv4-addr:value = '120.24.193.58']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d2daaecd-784f-5979-ac0e-2cfb9dffdf29",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 202.189.8.87",
+      "pattern": "[ipv4-addr:value = '202.189.8.87']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--636a49e9-7783-5666-89e4-b262237145d1",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 202.189.8.69",
+      "pattern": "[ipv4-addr:value = '202.189.8.69']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--eedaede7-65e3-5313-a74a-7637a1e4c2c0",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 202.189.8.193",
+      "pattern": "[ipv4-addr:value = '202.189.8.193']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2c09c6cf-ffdc-536a-8d54-1b79ee803c6a",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 47.92.6.64",
+      "pattern": "[ipv4-addr:value = '47.92.6.64']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2cf3015c-bda1-5c5e-8f5a-224e3eea18dc",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: ipany.kr",
+      "pattern": "[domain-name:value = 'ipany.kr']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--557af704-5b22-5d25-a287-b88619f905f8",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: 7051.gsm.360safe.company",
+      "pattern": "[domain-name:value = '7051.gsm.360safe.company']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4e9c38b6-16c5-5398-9b03-3d6cd3db0920",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: 114dns.com",
+      "pattern": "[domain-name:value = '114dns.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--50eb75d9-429e-5095-9040-e4a8c67a25e1",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: st.360safe.company",
+      "pattern": "[domain-name:value = 'st.360safe.company']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e745c26d-d0dd-5d68-b0af-bb53edb15164",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: cf.duba.net",
+      "pattern": "[domain-name:value = 'cf.duba.net']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--31d88e6f-7946-559b-aa51-09b51f361cdd",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: f.360.cn",
+      "pattern": "[domain-name:value = 'f.360.cn']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--4bfdd431-fd3c-502c-a8dc-8d53108a8465",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: winxppy.org",
+      "pattern": "[domain-name:value = 'winxppy.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2e812fd7-6129-556f-9414-3dc56eb7494a",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: win7py.org",
+      "pattern": "[domain-name:value = 'win7py.org']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--614e1eb7-e654-542c-ad1f-6e02c10429ba",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: eset.com",
+      "pattern": "[domain-name:value = 'eset.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e1edf184-1750-5498-84ac-6fabe2a2e394",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: agt.wcsset.com",
+      "pattern": "[domain-name:value = 'agt.wcsset.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5e3bc00e-30f6-5bd4-9503-5b69080c3139",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "url: https://ipany.kr/download/IPanyVPNsetup.zip",
+      "pattern": "[url:value = 'https://ipany.kr/download/IPanyVPNsetup.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--030ee4fa-ec00-51f6-8a18-5abf370899ef",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "url: https://ipany.kr/",
+      "pattern": "[url:value = 'https://ipany.kr/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e45e600b-329c-5799-9583-b6b80883f997",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "email: threatintel@eset.com",
+      "pattern": "[email-addr:value = 'threatintel@eset.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_006"
+      ]
+    },
+    {
+      "type": "vulnerability",
+      "spec_version": "2.1",
+      "id": "vulnerability--43592aaa-2a21-5370-8d26-2dffc143fd1e",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "CVE-2024-7344",
+      "external_references": [
+        {
+          "source_name": "cve",
+          "external_id": "CVE-2024-7344"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--e7ed5e10-df68-58b3-9500-995e671dece9",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1583.001",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--ea40ed62-7aab-567f-a620-15a692b79ec5",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1583.004",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1583.004"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--e8cf3bf1-7077-56c2-972f-8fe2d538266d",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1608.001",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1608.001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--de6d6ecf-c925-5e3d-baa9-02ba1753409c",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1608.002",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1608.002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--24bb2afa-d957-5c45-91df-072038e2279f",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1588.001",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--fc481877-eb25-5c8a-a76b-4a61a8a15f29",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1588.002",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--fa43178b-d379-5973-9516-cba856a4e3c8",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1588.003",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.003"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--d0cae61e-f4ae-5914-a431-e059b90defa2",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1588.005",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1588.005"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--eaf4dceb-71a9-5fc2-bc45-306d11002d53",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1190",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1190"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--66897be7-dd35-53ff-b95b-b8ccbaf44137",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1195.002",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1195.002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--3958203a-9c53-517a-b7b1-2f259c469811",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1059.003",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1059.003"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--c98bafac-bf40-5093-96d0-a9c557be9fc9",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1059.006",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1059.006"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--d9147692-3039-5ed3-b409-1954c9384987",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1547.001",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1547.001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--3b427f33-81b3-5729-9f30-4f2413a4ed85",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1547.004",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1547.004"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--306f2a45-46b6-5688-b1aa-d0850660046b",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1574.002",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1574.002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--96f62d95-814f-5d06-bfe5-8dc5f533e17a",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1222.001",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1222.001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--1fcae2dd-7722-5c57-970f-272ab74c6d9d",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1070.004",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1070.004"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--f1661da9-b7b8-562f-91f9-6fc9a8e8f6d6",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1036.005",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1036.005"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--f40e80c1-3ae4-5689-8a85-0805afbccb49",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1112",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1112"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--7e2e68bb-fc25-58d9-92bf-39038bf4194b",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1027.007",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1027.007"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--6ffba83c-fd8f-5011-9a83-c1c2b0551fbf",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1027.009",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1027.009"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--e20aa561-33de-5794-8ad5-c4fd62e263b0",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1553.002",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1553.002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--0abebdfd-65bf-5434-aaad-519b858075b8",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1217",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1217"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--940452eb-60de-5cfa-9be7-b5db3df60ebe",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1083",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1083"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--6668bb66-992d-581b-bf3c-fe49e52bdf2c",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1120",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1120"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--b8925910-7478-5aa5-b45e-5d61b9998bc4",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1057",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1057"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--a2c54f3e-d83e-58c5-afd9-cc0cd02b6fd9",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1012",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1012"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--49656037-2a66-5189-a9ee-52fa83f67100",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1518",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1518"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--9de96598-1fcf-5e7b-a98d-9c60d6304db5",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1082",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1082"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--c95c6048-fd6b-5b19-957c-5b25635c6965",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1614",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1614"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--ce34762f-1b91-55ca-9e95-0278cc0e0d8e",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1016",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1016"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--efdd38dc-9485-515b-ae9c-e018f5917500",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1016.002",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1016.002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--ef6e5534-049e-5585-a07b-5b8964bd0f01",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1033",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1033"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--9f01c3d1-5ccf-5b15-b7d2-7fa04eb8488d",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1560.002",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1560.002"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--6c886e52-3154-5ba6-bdee-059c4f352671",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1123",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1123"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--fe7afc73-774a-53e8-b74b-f0104b8d1949",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1005",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1005"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--3ef29a76-78d1-556a-b5a0-c1ec308b2c4b",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1074.001",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1074.001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--73577759-b292-535d-88c3-7ed2119c7f23",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1113",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1113"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--983df4a9-cf2a-575a-bddc-ee89a0554d4d",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1125",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1125"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--e4744e16-5012-5628-8530-5a0997238270",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1071.004",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1071.004"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--b2eda56c-bdda-5cba-9028-942b131558b4",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1132.001",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1132.001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--edd1e802-e572-50e1-92cf-4bdc580eeeaa",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1573.001",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1573.001"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--40253c8b-0db5-5435-801e-2fe82148263e",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1008",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1008"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--d8004780-bcf2-568c-b4a0-cee87f0730a2",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1105",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1105"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--178add05-301e-5614-bade-bfa601ab8881",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1104",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1104"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--f5781629-5a8b-53ab-8fdc-5cd07c768332",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1095",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1095"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--22d3cc9c-d37b-5242-8f59-2ab1a3384b70",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1090",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1090"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--6c2e45b9-cc85-55c4-b28b-8ecfaae6b36e",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1219",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1219"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--97688341-395e-52d9-a719-fc6427183750",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1020",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1020"
+        }
+      ]
+    },
+    {
+      "type": "attack-pattern",
+      "spec_version": "2.1",
+      "id": "attack-pattern--6dfb9615-65f2-5c87-8c0c-f0327ecf9412",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "T1041",
+      "external_references": [
+        {
+          "source_name": "mitre-attack",
+          "external_id": "T1041"
+        }
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8d577596-12b2-522c-bbfd-42dacf9f4a7c",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 185.91.69.119",
+      "pattern": "[ipv4-addr:value = '185.91.69.119']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--862456ac-16db-568e-a96c-ad993e8bb92b",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 92.118.112.130",
+      "pattern": "[ipv4-addr:value = '92.118.112.130']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--464931de-b08c-5a7b-954e-e7b405d1b852",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 193.124.185.116",
+      "pattern": "[ipv4-addr:value = '193.124.185.116']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--be625c57-2ee2-597f-b0e9-5922057cd307",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 193.124.185.117",
+      "pattern": "[ipv4-addr:value = '193.124.185.117']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5b69e755-35ba-5d03-9557-ba5ace137c56",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 188.119.113.152",
+      "pattern": "[ipv4-addr:value = '188.119.113.152']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--943e0294-3db9-5221-8fc6-819fb2a81b34",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 185.147.124.40",
+      "pattern": "[ipv4-addr:value = '185.147.124.40']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--515a556f-9afb-58da-a5ff-1530db73a2a6",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 31.214.157.49",
+      "pattern": "[ipv4-addr:value = '31.214.157.49']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9111c4b1-b4a6-509d-8292-16f590b0f93a",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 178.215.224.252",
+      "pattern": "[ipv4-addr:value = '178.215.224.252']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e78f9677-b18c-5893-be71-2caa61bb4310",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: web.de",
+      "pattern": "[domain-name:value = 'web.de']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--997d966e-cf75-5471-bb05-91ca8f632547",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: promtcraft.online",
+      "pattern": "[domain-name:value = 'promtcraft.online']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--98e1dd41-b1b2-56fa-9f2f-770f1a1f7d51",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: github-scanner.com",
+      "pattern": "[domain-name:value = 'github-scanner.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36190986-010c-5193-9317-e4f4fda04243",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: eemmbryequo.shop",
+      "pattern": "[domain-name:value = 'eemmbryequo.shop']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ecbaecf6-fc53-5e01-b52a-8e582c146ea3",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: reggwardssdqw.shop",
+      "pattern": "[domain-name:value = 'reggwardssdqw.shop']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--59e7dd61-04bc-5d22-a1d3-cfe8103b0a16",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: relaxatinownio.shop",
+      "pattern": "[domain-name:value = 'relaxatinownio.shop']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6d092215-b800-55cb-bf4c-30ec5fa9a7ed",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: tesecuuweqo.shop",
+      "pattern": "[domain-name:value = 'tesecuuweqo.shop']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--00ec63ac-e836-5f35-8fd7-426b938c43c7",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: tendencctywop.shop",
+      "pattern": "[domain-name:value = 'tendencctywop.shop']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--91aa0bb4-4f57-53b6-8717-ac2f8a155ef4",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: licenseodqwmqn.shop",
+      "pattern": "[domain-name:value = 'licenseodqwmqn.shop']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c1ce6bf6-329e-58e1-b855-32820f71cc91",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: keennylrwmqlw.shop",
+      "pattern": "[domain-name:value = 'keennylrwmqlw.shop']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ed243b44-5c96-5551-a90b-286c75062df9",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: steamcommunity.com",
+      "pattern": "[domain-name:value = 'steamcommunity.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d91445d1-163a-5926-baae-358aa455844c",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: ricardo.aljiri.es",
+      "pattern": "[domain-name:value = 'ricardo.aljiri.es']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--38ffb1b6-bc7a-5273-9eff-f8df76a270cb",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: greshunka.com",
+      "pattern": "[domain-name:value = 'greshunka.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d83550aa-05b6-5f01-a1ec-b46ef29e852e",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: tiguanin.com",
+      "pattern": "[domain-name:value = 'tiguanin.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--282c1a3c-f4de-52e0-812f-bb5851b67a4e",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: bazarunet.com",
+      "pattern": "[domain-name:value = 'bazarunet.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77d82ac4-fcdc-5d81-9b15-6b7b71cc3004",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: rilomenifis.com",
+      "pattern": "[domain-name:value = 'rilomenifis.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--41253077-776e-53ed-afeb-738ca56bed5d",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: isomicrotich.com",
+      "pattern": "[domain-name:value = 'isomicrotich.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d373770e-a4e4-556b-8825-7288cef6ce19",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: promptcraft.online",
+      "pattern": "[domain-name:value = 'promptcraft.online']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--da20d98d-41d4-5534-9e4d-c73829f7e3f5",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "url: https://steamcommunity.com/profiles/76561199724331900",
+      "pattern": "[url:value = 'https://steamcommunity.com/profiles/76561199724331900']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bb902aff-004f-523e-bb9d-9261d4590998",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "url: https://ricardo.aljiri.es/ricardo/captchaV4DE/",
+      "pattern": "[url:value = 'https://ricardo.aljiri.es/ricardo/captchaV4DE/']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aa00ca2b-2478-5a30-8cfd-673cf6ed1375",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "url: http://188.119.113.152/x64_stealth.dll",
+      "pattern": "[url:value = 'http://188.119.113.152/x64_stealth.dll']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--e51455f6-7fd9-55c1-a8f3-90c3cdfc51a8",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "url: http://185.147.124.40/Capcha.html",
+      "pattern": "[url:value = 'http://185.147.124.40/Capcha.html']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--cbf474a0-3dcf-5ffd-8e78-0202352c57d9",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "url: http://31.214.157.49/chrome.zip",
+      "pattern": "[url:value = 'http://31.214.157.49/chrome.zip']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7fa2e3b-1e90-53bd-a8a4-3ef12cb69c47",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "url: http://178.215.224.252/v10/ukyh.php",
+      "pattern": "[url:value = 'http://178.215.224.252/v10/ukyh.php']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c6da02f-e523-53df-8ef0-65c82c462250",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "url: http://31.214.157.49/A6DxMijz_hdKR2Jol_PIMar1Q8.txt",
+      "pattern": "[url:value = 'http://31.214.157.49/A6DxMijz_hdKR2Jol_PIMar1Q8.txt']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a69cb13d-667e-5a68-ad01-d7c76ee82939",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "url: https://github-scanner.com/l6E.exe",
+      "pattern": "[url:value = 'https://github-scanner.com/l6E.exe']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b215a192-9441-5ced-bc72-613f254cd0e6",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "email: resizenreyl6@web.de",
+      "pattern": "[email-addr:value = 'resizenreyl6@web.de']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--01366458-7a38-57cd-a563-07d573618cd9",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: d9ab6cfa60cc75785e31ca9b5a31dae1c33022bdb90cb382ef3ca823c627590d",
+      "pattern": "[file:hashes.'SHA-256' = 'd9ab6cfa60cc75785e31ca9b5a31dae1c33022bdb90cb382ef3ca823c627590d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48a3e011-6cfc-5ae8-869c-5fdc815c474b",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: d737637ee5f121d11a6f3295bf0d51b06218812b5ec04fe9ea484921e905a207",
+      "pattern": "[file:hashes.'SHA-256' = 'd737637ee5f121d11a6f3295bf0d51b06218812b5ec04fe9ea484921e905a207']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d767b436-ef07-575d-a965-8dcdc22fe34a",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 5d5b4f259ef3b3d20f6ef1a63def6dee9326efe2b7b7b7e474008aa978f1f19b",
+      "pattern": "[file:hashes.'SHA-256' = '5d5b4f259ef3b3d20f6ef1a63def6dee9326efe2b7b7b7e474008aa978f1f19b']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--43999527-f0fd-56ba-a989-8d13236518a4",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: e726d3324ca8b9a8da4d317c5d749dd0ad58fd447a2eb5eee75ef14824339cd5",
+      "pattern": "[file:hashes.'SHA-256' = 'e726d3324ca8b9a8da4d317c5d749dd0ad58fd447a2eb5eee75ef14824339cd5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_034"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--bc1f4a40-4c15-5bad-b61c-72d465f23da4",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 156.247.33.53",
+      "pattern": "[ipv4-addr:value = '156.247.33.53']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a13038a5-aae1-5c7e-b2e7-61b1132ff201",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 45.195.148.107",
+      "pattern": "[ipv4-addr:value = '45.195.148.107']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3df67eb5-561f-5435-a24b-a902346a98f0",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "ipv4: 203.0.113.200",
+      "pattern": "[ipv4-addr:value = '203.0.113.200']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--116a5c98-9cb4-56cb-bfc7-67866d2f93cf",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "domain: intezer.com",
+      "pattern": "[domain-name:value = 'intezer.com']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c9c262c0-7d28-588e-98fe-822048ea20cb",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 08dad42da5aba6ef48fca27c783f78f06ab9ea7a933420e4b6b21e12e550dd7d",
+      "pattern": "[file:hashes.'SHA-256' = '08dad42da5aba6ef48fca27c783f78f06ab9ea7a933420e4b6b21e12e550dd7d']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--02c5f058-86c0-5d47-9752-98ecc62add55",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 33bc111238a0c6f10f6fe3288b5d4efe246c20efd8d85b4fe88f7d602d70738e",
+      "pattern": "[file:hashes.'SHA-256' = '33bc111238a0c6f10f6fe3288b5d4efe246c20efd8d85b4fe88f7d602d70738e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--36543e0a-f47f-5017-843d-2cc2f0124f57",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 50a64e97c6a5417023f3561f33291b448ce830a4d99c40356af67301c8fa7523",
+      "pattern": "[file:hashes.'SHA-256' = '50a64e97c6a5417023f3561f33291b448ce830a4d99c40356af67301c8fa7523']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3a64c716-7112-5990-a2b2-dedf324a8c15",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 6d4dd4334791c91bb09e7a91dd5c450b2c6e3348a5586de011c54ce3f473f619",
+      "pattern": "[file:hashes.'SHA-256' = '6d4dd4334791c91bb09e7a91dd5c450b2c6e3348a5586de011c54ce3f473f619']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ff53a03e-5bb5-59c7-94e2-865c222fdcb2",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 76fc76dc651c3cc9d766a6ad8a90f605326463bc4cb2f8f053d44dfbc913beee",
+      "pattern": "[file:hashes.'SHA-256' = '76fc76dc651c3cc9d766a6ad8a90f605326463bc4cb2f8f053d44dfbc913beee']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1525be0c-b8b2-5582-a597-439d4e69bdae",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: ad23f5c9bab137dc24343fc410f7587885aab6772dee5e75a216ed579c6ee420",
+      "pattern": "[file:hashes.'SHA-256' = 'ad23f5c9bab137dc24343fc410f7587885aab6772dee5e75a216ed579c6ee420']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--77bca078-4f66-50ca-bbf7-09119f6155c8",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: c497506fe2df57c39fcf92398f4864ca4bfcb1a6f2f80c3c520166bc61882855",
+      "pattern": "[file:hashes.'SHA-256' = 'c497506fe2df57c39fcf92398f4864ca4bfcb1a6f2f80c3c520166bc61882855']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9eb17e09-cf18-5d76-bb9b-eb5fb3fa2481",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: e49b085f5484531395b5a7903f004b2a02a2b4ebfa46116d1a665ba881b1f528",
+      "pattern": "[file:hashes.'SHA-256' = 'e49b085f5484531395b5a7903f004b2a02a2b4ebfa46116d1a665ba881b1f528']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8f2b788d-cd77-5830-abbf-b1685577a2b8",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: c636120749b49f47fc8d42409ead6c51ea44bc40c815370997ca63f48acdf002",
+      "pattern": "[file:hashes.'SHA-256' = 'c636120749b49f47fc8d42409ead6c51ea44bc40c815370997ca63f48acdf002']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--0f22dd51-c234-5626-8da3-aa8270e792b1",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 79acdca5247ca9719f2f3a34c7942cd60b209f7b616efa5dd81e6656a8baf9a5",
+      "pattern": "[file:hashes.'SHA-256' = '79acdca5247ca9719f2f3a34c7942cd60b209f7b616efa5dd81e6656a8baf9a5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ae81bfcf-24c8-587b-93e0-0edad889c36f",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 70facc8ad5db172e235b4cc720a0edaedd4470b8a6ec5da8dee2758f4a1aafef",
+      "pattern": "[file:hashes.'SHA-256' = '70facc8ad5db172e235b4cc720a0edaedd4470b8a6ec5da8dee2758f4a1aafef']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d7d5b168-dbea-549b-9a8e-56f43ed9966c",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: e9e4751c88d3a1a4bfdd5d07bb35636787b0d6fbf68b17642d3fe03cbe5ebf70",
+      "pattern": "[file:hashes.'SHA-256' = 'e9e4751c88d3a1a4bfdd5d07bb35636787b0d6fbf68b17642d3fe03cbe5ebf70']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ccd8d03c-8b89-5c48-91f1-bfb0565d3c12",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: de8a0da702a491f610b9e85050d8641cadf4ed84edf4d151f94335b0d78d6636",
+      "pattern": "[file:hashes.'SHA-256' = 'de8a0da702a491f610b9e85050d8641cadf4ed84edf4d151f94335b0d78d6636']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--3c0dbb70-096c-5fb5-9628-b527e68d6bd8",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 6d2a4d9e2fc6e4dac2c426851b4bdf86dd63a5515d8d853e622a0bc01d250ce9",
+      "pattern": "[file:hashes.'SHA-256' = '6d2a4d9e2fc6e4dac2c426851b4bdf86dd63a5515d8d853e622a0bc01d250ce9']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9383e1f7-a6d2-593d-9f81-11f1067c6fea",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 4a68bdfa3e31a8c063bbf94469160eb7998a556027d5ad33f37c347a71c2d3a4",
+      "pattern": "[file:hashes.'SHA-256' = '4a68bdfa3e31a8c063bbf94469160eb7998a556027d5ad33f37c347a71c2d3a4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--aaa41198-5a77-5694-9ed3-1b14a5f27c44",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 7c31c4d0308fb1d67f6af48a76138a9db19f494c1e9a12debdcca7382ad5418c",
+      "pattern": "[file:hashes.'SHA-256' = '7c31c4d0308fb1d67f6af48a76138a9db19f494c1e9a12debdcca7382ad5418c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--110e8350-f06a-5632-ab89-05ef67f64ac7",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 5f9a5ad43a9f79976cd7014ce072429ef2edbae872b4226372cfb07d8a86b8a5",
+      "pattern": "[file:hashes.'SHA-256' = '5f9a5ad43a9f79976cd7014ce072429ef2edbae872b4226372cfb07d8a86b8a5']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--063179df-cc0d-5a1c-8727-9d072c237433",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 3ac3ca18142a935608cb0d2c8d6421ebb9abc30bce93f094447b9c3f63fe791b",
+      "pattern": "[file:hashes.'SHA-256' = '3ac3ca18142a935608cb0d2c8d6421ebb9abc30bce93f094447b9c3f63fe791b']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c602801f-faea-5678-b363-97dc94c1655e",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 9d97f3f55bc647911e14a36c83f263e91662cf9d13a2fc3ec7c92dedb8977d37",
+      "pattern": "[file:hashes.'SHA-256' = '9d97f3f55bc647911e14a36c83f263e91662cf9d13a2fc3ec7c92dedb8977d37']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6a2c6447-3cbb-5c53-b982-256fff997faa",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: c070749f95aeeefcd1c3a875c1b8e77b57cad0c8338436af9a3c9e1323fd4e11",
+      "pattern": "[file:hashes.'SHA-256' = 'c070749f95aeeefcd1c3a875c1b8e77b57cad0c8338436af9a3c9e1323fd4e11']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2ea3fef0-0d9b-5c68-9aad-d625b17993e7",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 7eaed6fa867875119c3ebb40aa24716d91fdbccb2106fa4708ff0637920a920c",
+      "pattern": "[file:hashes.'SHA-256' = '7eaed6fa867875119c3ebb40aa24716d91fdbccb2106fa4708ff0637920a920c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--16c63aa7-b621-57c8-abc5-c28ed4fa9534",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: fa26722e99763a29af160fae64183a47a57362b666753624b78e954c8cde0525",
+      "pattern": "[file:hashes.'SHA-256' = 'fa26722e99763a29af160fae64183a47a57362b666753624b78e954c8cde0525']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--49669503-c828-5f96-8058-158ce60b84ee",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 9aa51d1c82fdbc8f0f27340180bd40faa7e76b8ac6d204b2d3548cfd0897d805",
+      "pattern": "[file:hashes.'SHA-256' = '9aa51d1c82fdbc8f0f27340180bd40faa7e76b8ac6d204b2d3548cfd0897d805']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c4436e42-3df4-5ea8-9b72-854d38b20dc4",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 58416315c61ed5cb2c754244ed5c081963dabf3e698b04226a00f978cd913e84",
+      "pattern": "[file:hashes.'SHA-256' = '58416315c61ed5cb2c754244ed5c081963dabf3e698b04226a00f978cd913e84']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--78bff364-1452-5e13-a6d2-d0e332a8ab3a",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: f2f96e5ac1b4bd6cac49c71ca2010dcbe5751757483520cfc7dddf4fb7186044",
+      "pattern": "[file:hashes.'SHA-256' = 'f2f96e5ac1b4bd6cac49c71ca2010dcbe5751757483520cfc7dddf4fb7186044']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f7f5b811-c503-5985-8f9f-8d22cb8b80bc",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 46af73560cafff5c8bbc16980d01641af0de3b689bc248dfb52afcf3a8a76a55",
+      "pattern": "[file:hashes.'SHA-256' = '46af73560cafff5c8bbc16980d01641af0de3b689bc248dfb52afcf3a8a76a55']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1b3c5076-d0c1-5b83-b664-1a9acdb8720b",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 7bff2404c2816c4e1576d449820f01e3f46e7c972beb1843e3b8da2e065f8dc3",
+      "pattern": "[file:hashes.'SHA-256' = '7bff2404c2816c4e1576d449820f01e3f46e7c972beb1843e3b8da2e065f8dc3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9ed4653c-8fc6-56d6-a95d-1985e1f513e4",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 94ff4679dd5aec7874354c14132701ecdfbbb558c6011e4952d13bf843255529",
+      "pattern": "[file:hashes.'SHA-256' = '94ff4679dd5aec7874354c14132701ecdfbbb558c6011e4952d13bf843255529']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--8cb4fdee-b429-5bc3-97c7-33a5f49889a0",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: ae6d88ea99e530f778ee6088862b50dfb6e8bb45857211e9105428c57c2a7b4a",
+      "pattern": "[file:hashes.'SHA-256' = 'ae6d88ea99e530f778ee6088862b50dfb6e8bb45857211e9105428c57c2a7b4a']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--c01c7e18-4700-541d-9cfa-7c5ee40d55f2",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 9aea0fdfead2e956bc0b4574c2b4cb2855dd9df6a5fd61d350f3285d249adfca",
+      "pattern": "[file:hashes.'SHA-256' = '9aea0fdfead2e956bc0b4574c2b4cb2855dd9df6a5fd61d350f3285d249adfca']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--fb48d8c9-a110-5eec-99e5-e56d44c397d7",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: c5d5054047a12efc68a67abd8f15069a853dd09800cd39d68df5a27702b45334",
+      "pattern": "[file:hashes.'SHA-256' = 'c5d5054047a12efc68a67abd8f15069a853dd09800cd39d68df5a27702b45334']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--48129878-ff87-528a-9344-3004330a0906",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: a97371df7d51fe0aee1d54b5b233a1713f69224802b1da35337a3041788990e6",
+      "pattern": "[file:hashes.'SHA-256' = 'a97371df7d51fe0aee1d54b5b233a1713f69224802b1da35337a3041788990e6']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b3da7ddb-3aab-5f59-94fb-832e04b2099c",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 4b6bf40dc331c89e416ef012a6dc4f55c83136197be7115246b42e4f7a828baa",
+      "pattern": "[file:hashes.'SHA-256' = '4b6bf40dc331c89e416ef012a6dc4f55c83136197be7115246b42e4f7a828baa']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--b6366516-ff2c-5dd1-98d5-8424f1b5a5ec",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 30147b6691e5bc1a15c76cebf81b2de77d9099e8200b6ed9742c6e3b36505f34",
+      "pattern": "[file:hashes.'SHA-256' = '30147b6691e5bc1a15c76cebf81b2de77d9099e8200b6ed9742c6e3b36505f34']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--d479e31f-5b51-5a5d-bc02-c1ffd43269af",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 9bd53057c8905d508374698e2595301f0be1529ec4ebfa71c09ad0c01a562982",
+      "pattern": "[file:hashes.'SHA-256' = '9bd53057c8905d508374698e2595301f0be1529ec4ebfa71c09ad0c01a562982']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--efaa676a-cff7-52fa-b082-a21dc6e0a21b",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 4d64c2d1ae0de0f3066a6c020ab7aa5a9dd487c0cf1ff1ca2e93d98ff30e039f",
+      "pattern": "[file:hashes.'SHA-256' = '4d64c2d1ae0de0f3066a6c020ab7aa5a9dd487c0cf1ff1ca2e93d98ff30e039f']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--58d3561e-3117-5b86-bfd6-67ee9c8b55bb",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 99fb7a40dbf6a042bcb77f67a5a76fe03ec3c6820ac5e15cb009795d545152ea",
+      "pattern": "[file:hashes.'SHA-256' = '99fb7a40dbf6a042bcb77f67a5a76fe03ec3c6820ac5e15cb009795d545152ea']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--73169b58-ac83-59f6-90ad-e56e652d2f64",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: d9e939f904a1cddf5fb8ffba14acbfe227ed5dfc4990b52a44d4dfd0baa6de4e",
+      "pattern": "[file:hashes.'SHA-256' = 'd9e939f904a1cddf5fb8ffba14acbfe227ed5dfc4990b52a44d4dfd0baa6de4e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5537a2e7-4665-5a13-8732-0dbdaa4dd36a",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 0b33f08bc2917c4825c053754fc88e16b35d1a8fff4135595b265a4c6f850250",
+      "pattern": "[file:hashes.'SHA-256' = '0b33f08bc2917c4825c053754fc88e16b35d1a8fff4135595b265a4c6f850250']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--35bd8580-37b7-5c4e-ab4b-dda370d43439",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: cd347b9f558cf024df1dbb62ed7a0d72a2edc04b1330058cfa1baf4fc3894e03",
+      "pattern": "[file:hashes.'SHA-256' = 'cd347b9f558cf024df1dbb62ed7a0d72a2edc04b1330058cfa1baf4fc3894e03']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--5ac59049-6d29-51f4-9961-3e0891e0fee7",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 8aa28f35dbafc18a37b07fd15bb599e3c8de5b692117f1c6fd491bd03028a423",
+      "pattern": "[file:hashes.'SHA-256' = '8aa28f35dbafc18a37b07fd15bb599e3c8de5b692117f1c6fd491bd03028a423']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--52b5f6c4-e620-5f52-ba1e-7059965fe337",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: d51db234d0236cd0dbfcf13adc33387f10920011537815d188eff012872e30be",
+      "pattern": "[file:hashes.'SHA-256' = 'd51db234d0236cd0dbfcf13adc33387f10920011537815d188eff012872e30be']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--7e970caf-290e-568a-9224-4fa0dd39552c",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: d0ce85ec31053478c67e4f53ca2ef9b7b1f0fda74621c9c7c8c1612772ca778c",
+      "pattern": "[file:hashes.'SHA-256' = 'd0ce85ec31053478c67e4f53ca2ef9b7b1f0fda74621c9c7c8c1612772ca778c']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--2355910c-59d0-53b5-8058-4059475c7200",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 504d7714419931f80b734e212a9431ec98887c56ade8966c4d7cae58b28d49ca",
+      "pattern": "[file:hashes.'SHA-256' = '504d7714419931f80b734e212a9431ec98887c56ade8966c4d7cae58b28d49ca']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--95da19ff-075f-55a8-b200-2dc17c9ef171",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 16bb3968e1112b63fef8a4e7bda9d021dfef6fd1955fdfa677545535a14a65b4",
+      "pattern": "[file:hashes.'SHA-256' = '16bb3968e1112b63fef8a4e7bda9d021dfef6fd1955fdfa677545535a14a65b4']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--6074e5e8-75a2-52fa-b611-a0e7d8a24b71",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 659ede632d3bfc28d143c144fdba34d08b21c4f97ce6c9dc1fcd4d2bf5cc25e3",
+      "pattern": "[file:hashes.'SHA-256' = '659ede632d3bfc28d143c144fdba34d08b21c4f97ce6c9dc1fcd4d2bf5cc25e3']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--a8e1474e-6635-5b78-80b3-f48c8d9c4118",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 463c9704fb009cd13e0ef50fa7d5035aa5f35b4841fe75ecab5c4a276601f837",
+      "pattern": "[file:hashes.'SHA-256' = '463c9704fb009cd13e0ef50fa7d5035aa5f35b4841fe75ecab5c4a276601f837']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--19bb4b9f-1afb-560e-93df-111382f1a094",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 3fc35cab1272f769af309cb46375e21680f13d629181c7646cb0cf2c9b2e72e7",
+      "pattern": "[file:hashes.'SHA-256' = '3fc35cab1272f769af309cb46375e21680f13d629181c7646cb0cf2c9b2e72e7']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--1bf1e3de-d96f-5a01-9c11-46aab21f3126",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: 517b43bf057877727387316d8538dc07599856eb428d43f512e89964a5dfb331",
+      "pattern": "[file:hashes.'SHA-256' = '517b43bf057877727387316d8538dc07599856eb428d43f512e89964a5dfb331']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--32d469b1-eeaa-5d26-99cf-1c86f8173e28",
+      "created": "2026-12-15T07:41:09.000Z",
+      "modified": "2026-12-15T07:41:09.000Z",
+      "name": "sha256: e54ce9939679c691dc5719e309a8d541183b6672269fd61013109ef0d8509b1e",
+      "pattern": "[file:hashes.'SHA-256' = 'e54ce9939679c691dc5719e309a8d541183b6672269fd61013109ef0d8509b1e']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-15T07:41:09.000Z",
+      "confidence": 100,
+      "labels": [
+        "unknown",
+        "source_doc:cte_ioc_012"
+      ]
+    }
+  ]
+}

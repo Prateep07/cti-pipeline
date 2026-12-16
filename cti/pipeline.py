@@ -131,7 +131,7 @@ class CTIPipeline:
 
         # 6. Layer 4b: Isolated (quote, indicator) re-verification
         if self.config.isolated_reverify and self.backend is not None and not degraded:
-            items = verify.isolated_reverify(items, self.backend)
+            items = verify.isolated_reverify(items, self.backend, catalog_path=self.attack_catalog_path)
             iso_hash = provenance.sha256_obj(items)
             provenance.append(audit_log, "isolated_reverify", prev_out, iso_hash, {"status_counts": dict(Counter(it.get("status") for it in items))}, self.audit_key)
             prev_out = iso_hash

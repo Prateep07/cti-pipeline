@@ -1,0 +1,1 @@
+{"raw": "{\n  \"items\": [\n    {\n      \"type\": \"ipv4\",\n      \"value\": \"203.0.113.199\",\n      \"quote\": \"Supplemental telemetry also linked secondary C2 traffic to 203.0.113.199 during lateral movement.\",\n      \"role\": \"unknown\",\n      \"confidence\": 0.8\n    }\n  ]\n}"}

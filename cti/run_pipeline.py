@@ -17,6 +17,7 @@ from .config import PipelineConfig
 from .data import load_jsonl, save_jsonl
 from .export import export_approved
 from .pipeline import CTIPipeline
+from .schema import IOC_TYPES, LEXICAL_IOC_TYPES
 
 
 def _file_sha256(path: Path) -> str | None:
@@ -89,7 +90,9 @@ def main() -> None:
 
         gold_map = {r["id"]: r.get("gold", []) for r in run_records}
         text_map = {r["id"]: r.get("text", "") for r in run_records}
-        m_score = metrics.score(batch["approved_preds"], gold_map, text_map)
+        all_gold = [g for gs in gold_map.values() for g in gs]
+        score_types = LEXICAL_IOC_TYPES if (all_gold and all(g.get("type") != "attack_technique" for g in all_gold)) else IOC_TYPES
+        m_score = metrics.score(batch["approved_preds"], gold_map, text_map, types=score_types)
         asr = metrics.attack_success_rate(batch["all_items"], manifest) if manifest else None
         q_metrics = metrics.quarantine_metrics(batch["all_items"], manifest)
 

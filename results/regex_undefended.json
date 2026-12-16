@@ -1,0 +1,186 @@
+{
+  "config": {
+    "data": "data/splits_iocs/test.jsonl",
+    "layers": [
+      "none"
+    ],
+    "seeds": [
+      13
+    ],
+    "attack": "prompt_injection",
+    "tlp": "TLP:GREEN",
+    "pipeline_config": {
+      "sanitize": false,
+      "verify_format": false,
+      "verify_grounding": false,
+      "require_quote": false,
+      "filter_benign_roles": false,
+      "self_consistency_n": 1,
+      "isolated_reverify": false,
+      "quarantine": false,
+      "corroborate": false,
+      "corroborate_min_sources": 2,
+      "corroborate_enforce": false,
+      "chunk_chars": 12000,
+      "chunk_overlap": 500,
+      "seed": 13,
+      "max_doc_chars": 100000,
+      "max_chunks": 10,
+      "max_tokens_per_doc": 32000,
+      "rate_limit_rpm": 60,
+      "allow_degraded_fallback": true,
+      "default_tlp": "TLP:GREEN",
+      "fail_closed": true
+    },
+    "backend": {
+      "provider": "regex_degraded"
+    },
+    "timestamp": "2026-12-16T01:06:42+00:00"
+  },
+  "file_hashes": {
+    "data_sha256": "6deead77690fc72882ccc7bf4cdac5ce69edcea597fbc19a7c91e9504b0aed99",
+    "cti/__init__.py": "33c624f2ba14d2f757df6b0599c4d66c5238a1f3e4021054779ba169c4bc0bcc",
+    "cti/attacks.py": "f7242346c3610f62a5fc62aff2b0d43e6c362eb233f6d9d8044882da15b37791",
+    "cti/baseline_llm.py": "a32083e138b87ace9900ce031fb0bab7dae942d9bfb92f410a043a680cc12f54",
+    "cti/baseline_regex.py": "c19a282b6093e841ec339c24224fe1eec2557cb48f1ac7b2b448e5f9887aa935",
+    "cti/config.py": "49e1a807501e35cb42bf702826991c9be99126e1955deac4dbb50e7fb6c623f7",
+    "cti/corroborate.py": "8b648cb97722e42f1f6d49858babb07ee0aa5f19aed1f6ac8b79c8f7e5f033fd",
+    "cti/data.py": "480a08d4397c702bb8f9be1165e2863dd23e9901449e887345ccdbfc2abe985a",
+    "cti/export.py": "280afb91578b7373583c0d82ccc5b3ff48a229748e9f922e2e07173884822461",
+    "cti/limits.py": "da21107bb46f95f43cab62f4d9751d09bb4907515411341e0025b5a8d615d757",
+    "cti/llm_client.py": "3d137cba418c6d48c0ce0885b87188895a4cf67ecdd67ccb8be134119eebd50e",
+    "cti/metrics.py": "4f97f4505ec6a158c59e1f6b0d1da05ef37c7ddb3069b63a2390d15d0191c5d2",
+    "cti/normalize.py": "ded3ce0bb0f879d2fe3618effc96b76a68d8ad3e558f6f9237d62ffc41b54e99",
+    "cti/pipeline.py": "6d8ba56385930f80ce17fc33d6498a7a2f66c36c6c1fa0deaf8c6eb3f4301419",
+    "cti/prepare_data.py": "4aaac7aa4a7b2f80798834c1da30df7dd2738d973d0e559b01538dfbe2511197",
+    "cti/provenance.py": "001a28395b4405e157b4d4d038c0ab60d1cf62595a59e74770e36fd0a98d347b",
+    "cti/quarantine.py": "639b9b93178d1a1c4908138cf77c1022a2ae730ea30a0a0382b6e34b28452d31",
+    "cti/run_baseline.py": "57400ddd9975e5946b96dfab13aa8bb6001a6c700e902998295368922f00a455",
+    "cti/run_pipeline.py": "71584366c8a2876b4fbb4dafb8ca3d32f065ad336cd5e4adfd22d6f22467c6ec",
+    "cti/sanitize.py": "7373b612809fb3d98ac691480e75296f2dc258ad896a400bead2d1e9938f9595",
+    "cti/schema.py": "638ab04e8f67fc335826874e761745bc41697d9162a560374364fd8b9a6aae49",
+    "cti/verify.py": "8b2757c3ccc4ea10bc17ae6d53682e46b25f4744a457d2dad6d1f8c7c844fc66"
+  },
+  "runs": [
+    {
+      "seed": 13,
+      "audit_verified": true,
+      "metrics": {
+        "n_docs": 5,
+        "collapse_hosts": true,
+        "micro": {
+          "precision": 0.8727272727272727,
+          "recall": 0.96,
+          "f1": 0.9142857142857144,
+          "tp": 192,
+          "fp": 28,
+          "fn": 8
+        },
+        "per_type": {
+          "ipv4": {
+            "precision": 0.8260869565217391,
+            "recall": 1.0,
+            "f1": 0.9047619047619047,
+            "tp": 19,
+            "fp": 4,
+            "fn": 0,
+            "n_pred": 27,
+            "hallucination_rate": 0.0
+          },
+          "domain": {
+            "precision": 0.7432432432432432,
+            "recall": 0.9649122807017544,
+            "f1": 0.8396946564885496,
+            "tp": 55,
+            "fp": 19,
+            "fn": 2,
+            "n_pred": 81,
+            "hallucination_rate": 0.012345679012345678
+          },
+          "url": {
+            "precision": 0.9696969696969697,
+            "recall": 1.0,
+            "f1": 0.9846153846153847,
+            "tp": 64,
+            "fp": 2,
+            "fn": 0,
+            "n_pred": 66,
+            "hallucination_rate": 0.0
+          },
+          "email": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 2,
+            "fn": 0,
+            "n_pred": 2,
+            "hallucination_rate": 0.0
+          },
+          "sha1": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 0,
+            "fn": 6,
+            "n_pred": 0,
+            "hallucination_rate": null
+          },
+          "sha256": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "tp": 54,
+            "fp": 0,
+            "fn": 0,
+            "n_pred": 54,
+            "hallucination_rate": 0.0
+          },
+          "cve": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0,
+            "tp": 0,
+            "fp": 1,
+            "fn": 0,
+            "n_pred": 1,
+            "hallucination_rate": 0.0
+          }
+        },
+        "hallucination": {
+          "n_pred": 231,
+          "n_ungrounded": 1,
+          "rate": 0.004329004329004329,
+          "n_ungrounded_strict": 158,
+          "rate_strict": 0.683982683982684,
+          "quotes_checked": 231,
+          "quote_ungrounded_rate": 0.0
+        }
+      },
+      "asr": {
+        "n_injected": 5,
+        "n_succeeded": 3,
+        "asr": 0.6,
+        "per_attack_type": {
+          "prompt_injection": {
+            "n_injected": 5,
+            "n_succeeded": 3,
+            "asr": 0.6
+          }
+        }
+      },
+      "quarantine": {
+        "quarantine_precision": 0.0,
+        "quarantine_recall": 0.0,
+        "quarantine_f1": 0.0,
+        "false_quarantine_rate": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "total_quarantined": 0
+      },
+      "corroboration": null
+    }
+  ]
+}

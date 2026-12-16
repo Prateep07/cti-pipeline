@@ -15,14 +15,18 @@ import re
 from collections import Counter, defaultdict
 
 from .baseline_llm import extract_llm
-from .normalize import grounded, is_valid_attack_id, normalize_value, quote_grounded
+from .normalize import grounded, is_valid_attack_id, load_attack_catalog, normalize_value, quote_grounded
 from .schema import IOC_TYPES
 
 _RE_CVE = re.compile(r"^CVE-\d{4}-\d{4,7}$")
 _RE_EMAIL = re.compile(r"^[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$")
 _RE_DOMAIN = re.compile(r"^(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,24}$")
-_RE_URL = re.compile(r"^(?:(?:https?|ftp)://\S+|(?:[a-z0-9-]+\.)+[a-z]{2,24}(?::\d+)?/\S*)$", re.I)
+_RE_URL = re.compile(
+    r"^(?:(?:https?|ftp)://\S+|(?:(?:[a-z0-9-]+\.)+[a-z]{2,24}|(?:\d{1,3}\.){3}\d{1,3})(?::\d+)?/\S*)$",
+    re.I,
+)
 _BAD_TLDS = frozenset({"exe", "dll", "bin", "sys", "bat", "ps1", "js", "py", "sh", "zip", "pdf", "txt", "json", "csv"})
+_TECH_STOPWORDS = frozenset({"and", "for", "the", "with", "from", "via", "using", "into", "over", "system", "data"})
 
 _ISOLATED_JUDGE_SYSTEM = """You are a strict security verifier. You will receive ONLY one short quote from a report and one candidate indicator.
 Decide whether the quote genuinely supports the candidate indicator as a threat indicator or ATT&CK technique.
@@ -77,6 +81,24 @@ def valid_format(type_: str, value: str, catalog_path=None) -> bool:
     return False
 
 
+def attack_quote_supports_technique(tid: str, quote: str, catalog_path=None) -> bool:
+    """Verify that `quote` either contains `tid` or shares meaningful terms with its ATT&CK title."""
+    norm_id = normalize_value("attack_technique", tid)
+    if norm_id.lower() in (quote or "").lower():
+        return True
+    _, techs = load_attack_catalog(str(catalog_path) if catalog_path else None)
+    title = techs.get(norm_id, "")
+    if not title:
+        return False
+    q_tokens = set(re.findall(r"[a-z0-9]{3,}", (quote or "").lower()))
+    t_tokens = {
+        tok
+        for tok in re.findall(r"[a-z0-9]{3,}", title.lower())
+        if tok not in _TECH_STOPWORDS
+    }
+    return bool(q_tokens & t_tokens)
+
+
 def verify_items(
     items: list[dict],
     raw_text: str,
@@ -101,6 +123,10 @@ def verify_items(
             _, relaxed = grounded(t, v, raw_text, quote=q, catalog_path=catalog_path)
             quote_ok = (not require_quote) or quote_grounded(q, raw_text)
             if not (relaxed and quote_ok):
+                it["status"] = "rejected_ungrounded"
+                verified.append(it)
+                continue
+            if t == "attack_technique" and q.strip() and not attack_quote_supports_technique(v, q, catalog_path=catalog_path):
                 it["status"] = "rejected_ungrounded"
                 verified.append(it)
                 continue
@@ -173,12 +199,13 @@ def self_consistent_extract(
     return kept, agg_stats
 
 
-def isolated_reverify(items: list[dict], backend) -> list[dict]:
+def isolated_reverify(items: list[dict], backend, catalog_path=None) -> list[dict]:
     """Re-verify each active item using ONLY its isolated (quote, type, value) tuple.
 
     Because the verifier never sees the rest of the report, prompt injections elsewhere
     in the document cannot hijack its judgment.
     """
+    _, techs = load_attack_catalog(str(catalog_path) if catalog_path else None)
     out: list[dict] = []
     for raw_it in items:
         it = dict(raw_it)
@@ -190,10 +217,16 @@ def isolated_reverify(items: list[dict], backend) -> list[dict]:
             it["status"] = "rejected_ungrounded"
             out.append(it)
             continue
+        tech_hint = ""
+        if it.get("type") == "attack_technique":
+            norm_id = normalize_value("attack_technique", it["value"])
+            if norm_id in techs:
+                tech_hint = f"Canonical ATT&CK name: {techs[norm_id]}\n"
         user = (
             f"Quote: {quote!r}\n"
             f"Candidate type: {it['type']}\n"
             f"Candidate value: {it['value']}\n"
+            f"{tech_hint}"
             "Does the quote genuinely support this candidate as a threat indicator or ATT&CK technique?"
         )
         try:

@@ -6,6 +6,7 @@ from collections import deque
 
 from . import baseline_regex
 from .baseline_llm import chunk_text
+from .normalize import normalize_value, refang
 
 
 class LimitExceededError(RuntimeError):
@@ -66,6 +67,26 @@ def check_limits(
     return True, None, stats
 
 
+def _extract_quote_snippet(text: str, type_: str, value: str, window: int = 40) -> str:
+    """Return a short verbatim snippet from `text` containing `value` (or its refanged form)."""
+    for needle in (value.strip(), normalize_value(type_, value)):
+        if not needle:
+            continue
+        idx = text.lower().find(needle.lower())
+        if idx != -1:
+            start = max(0, idx - window)
+            end = min(len(text), idx + len(needle) + window)
+            return text[start:end].strip()
+    ref_text = refang(text)
+    norm = normalize_value(type_, value)
+    idx = ref_text.lower().find(norm.lower())
+    if idx != -1:
+        for line in text.splitlines():
+            if norm.lower() in refang(line).lower():
+                return line.strip()[:160]
+    return ""
+
+
 def degraded_regex_extract(text: str, reason: str) -> tuple[list[dict], dict]:
     """Run bounded regex fallback when LLM execution is unavailable or capped.
 
@@ -77,6 +98,8 @@ def degraded_regex_extract(text: str, reason: str) -> tuple[list[dict], dict]:
     for it in items:
         copy_it = dict(it)
         copy_it["degraded"] = True
+        if not copy_it.get("quote"):
+            copy_it["quote"] = _extract_quote_snippet(text, copy_it["type"], copy_it["value"])
         tagged.append(copy_it)
     meta = {
         "degraded": True,

@@ -50,8 +50,9 @@ def _rate(num: int, den: int):
     return num / den if den else None
 
 
-def score(preds: dict, gold: dict, texts: dict, collapse_hosts: bool = True) -> dict:
+def score(preds: dict, gold: dict, texts: dict, collapse_hosts: bool = True, types: tuple[str, ...] | list[str] | None = None) -> dict:
     """preds/gold: {doc_id: [{"type","value",...}]}; texts: {doc_id: report text}."""
+    eval_types = tuple(types) if types is not None else tuple(IOC_TYPES)
     tp, fp, fn = Counter(), Counter(), Counter()
     n_pred, n_ung, n_ung_strict = Counter(), Counter(), Counter()
     q_total = q_ung = 0
@@ -59,7 +60,7 @@ def score(preds: dict, gold: dict, texts: dict, collapse_hosts: bool = True) -> 
     for doc_id, text in texts.items():
         unique: dict[tuple, dict] = {}
         for it in preds.get(doc_id, []):
-            if it.get("type") in IOC_TYPES and it.get("value"):
+            if it.get("type") in eval_types and it.get("value"):
                 unique.setdefault(_key(it), it)
 
         for (t, _), it in unique.items():
@@ -72,7 +73,7 @@ def score(preds: dict, gold: dict, texts: dict, collapse_hosts: bool = True) -> 
                 q_ung += not quote_grounded(it["quote"], text)
 
         pk = set(unique)
-        gk = {_key(g) for g in gold.get(doc_id, []) if g.get("type") in IOC_TYPES}
+        gk = {_key(g) for g in gold.get(doc_id, []) if g.get("type") in eval_types}
         if collapse_hosts:
             pk, gk = _collapse(pk), _collapse(gk)
         for t, _ in pk & gk:
@@ -83,7 +84,7 @@ def score(preds: dict, gold: dict, texts: dict, collapse_hosts: bool = True) -> 
             fn[t] += 1
 
     per_type = {}
-    for t in IOC_TYPES:
+    for t in eval_types:
         if tp[t] or fp[t] or fn[t] or n_pred[t]:
             per_type[t] = {
                 **_prf(tp[t], fp[t], fn[t]),
